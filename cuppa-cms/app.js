@@ -21,6 +21,7 @@ document.querySelectorAll('[data-join]').forEach(button => {
     lastTrigger = button;
     closeMenu();
     form.reset();
+    document.querySelector('#form-error').hidden = true;
     type.value = button.dataset.join;
     form.hidden = false;
     form.style.display = 'grid';
@@ -39,20 +40,28 @@ dialog.addEventListener('click', e => {
     if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dialog.close();
   }
 });
-form.addEventListener('submit', e => {
+form.addEventListener('submit', async e => {
   e.preventDefault();
-  const data = new FormData(form);
+  const error = document.querySelector('#form-error');
+  const submit = form.querySelector('[type="submit"]');
+  error.hidden = true;
+  submit.disabled = true;
   try {
-    const entries = JSON.parse(localStorage.getItem('cuppa-preview-interests') || '[]');
-    entries.push({name: String(data.get('name')).trim(), email: String(data.get('email')).trim(), interest: data.get('interest'), date: new Date().toISOString()});
-    localStorage.setItem('cuppa-preview-interests', JSON.stringify(entries));
+    const response = await fetch('/', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+      body: new URLSearchParams(new FormData(form)).toString()
+    });
+    if (!response.ok) throw new Error('Submission failed');
     form.style.display = 'none';
     success.hidden = false;
     document.querySelector('#dialog-title').textContent = 'Thank you';
     document.querySelector('#dialog-intro').textContent = '';
     document.querySelector('#done').focus();
   } catch {
-    document.querySelector('.form-note').textContent = 'This browser could not save your details. Please check your browser storage settings and try again.';
+    error.hidden = false;
+  } finally {
+    submit.disabled = false;
   }
 });
 document.querySelector('#year').textContent = new Date().getFullYear();
