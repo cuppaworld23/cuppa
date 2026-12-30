@@ -1,0 +1,68 @@
+{
+  "email": "hello@cuppa.world",
+  "hero_kicker": "The Online Friendship Club for 60+",
+  "hero_title": "Good company,",
+  "hero_emphasis": "wherever you are.",
+  "hero_intro": "Meet like-minded people, share a conversation and make new friends over a weekly cuppa.",
+  "hero_note": "Online Friendship, at your own pace",
+  "hero_image": "/companions.svg",
+  "hero_image_alt": "Illustration of two older friends enjoying a video chat over a cuppa",
+  "how_text": "Share your interests, meet like-minded members and enjoy messages or planned video chats together.",
+  "interests_intro": "Find companions through the things you love.",
+  "interests": [
+    {
+      "text": "Gardening"
+    },
+    {
+      "text": "Books"
+    },
+    {
+      "text": "Music"
+    },
+    {
+      "text": "Travel"
+    },
+    {
+      "text": "Cooking"
+    },
+    {
+      "text": "History"
+    },
+    {
+      "text": "Walking"
+    },
+    {
+      "text": "Art"
+    },
+    {
+      "text": "Sports"
+    }
+  ],
+  "membership_text": "We’re creating an affordable online friendship club for people aged 60+.",
+  "about_title": "What is Cuppa",
+  "about_intro": "Cuppa is a welcoming online membership club designed to help people aged 60+ build meaningful friendships.",
+  "about_points": [
+    {
+      "text": "Cuppa connects people through shared interests, hobbies and life experiences."
+    },
+    {
+      "text": "Members can discover like-minded companions, connect by mutual agreement and exchange calls and messages within a simple, accessible platform."
+    },
+    {
+      "text": "Friends can arrange regular video chats; a weekly cuppa together or a fortnightly-catch up, all by mutual agreement."
+    },
+    {
+      "text": "Members choose when they are available and can accept or decline communication at their own will and pace."
+    },
+    {
+      "text": "An affordable subscription model allows people to join themselves or receive a gifted membership from friends or family."
+    },
+    {
+      "text": "Friendship, independence and trust are at the heart of Cuppa’s vision."
+    }
+  ],
+  "footer_tagline": "An Online Friendship Club for 60+",
+  "teal": "#176c68",
+  "espresso": "#493127",
+  "caramel": "#e9ae78"
+}

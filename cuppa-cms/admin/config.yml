@@ -1,0 +1,46 @@
+backend:
+  name: github
+  repo: cuppaworld23/cuppa
+  branch: main
+
+media_folder: uploads
+public_folder: /uploads
+site_url: https://cuppa.world
+display_url: https://cuppa.world
+
+collections:
+  - name: pages
+    label: Cuppa website
+    files:
+      - name: home
+        label: Homepage
+        file: content/home.json
+        format: json
+        fields:
+          - {label: Contact email, name: email, widget: string}
+          - {label: Hero label, name: hero_kicker, widget: string}
+          - {label: Main headline, name: hero_title, widget: string}
+          - {label: Highlighted headline, name: hero_emphasis, widget: string}
+          - {label: Introduction, name: hero_intro, widget: text}
+          - {label: Friendship message, name: hero_note, widget: string}
+          - {label: Homepage illustration, name: hero_image, widget: image}
+          - {label: Illustration description, name: hero_image_alt, widget: string}
+          - {label: How it works text, name: how_text, widget: text}
+          - {label: Shared interests introduction, name: interests_intro, widget: text}
+          - label: Shared interests
+            name: interests
+            widget: list
+            fields:
+              - {label: Interest, name: text, widget: string}
+          - {label: Membership text, name: membership_text, widget: text}
+          - {label: What is Cuppa heading, name: about_title, widget: string}
+          - {label: What is Cuppa introduction, name: about_intro, widget: text}
+          - label: What is Cuppa bullet points
+            name: about_points
+            widget: list
+            fields:
+              - {label: Point, name: text, widget: text}
+          - {label: Footer tagline, name: footer_tagline, widget: string}
+          - {label: Teal, name: teal, widget: color, enableAlpha: false}
+          - {label: Espresso, name: espresso, widget: color, enableAlpha: false}
+          - {label: Caramel, name: caramel, widget: color, enableAlpha: false}

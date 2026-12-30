@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 5 110 120" width="330" height="360"><defs>
+ <g id="cup">
+  <path d="M33 49 C27 40 43 34 37 23 M53 43 C47 33 63 26 56 13" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M12 60 Q12 55 18 55 H70 Q76 55 76 61 V72 Q76 95 52 101 L39 109 L41 100 Q12 97 12 72 Z" fill="currentColor"/>
+  <path d="M76 62 H83 C100 62 100 82 84 84 H72" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+  <path d="M18 112 Q48 119 80 111" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+ </g>
+</defs><g color="#176C68"><use href="#cup"/></g></svg>
