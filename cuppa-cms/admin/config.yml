@@ -3,7 +3,7 @@ backend:
   repo: cuppaworld23/cuppa
   branch: main
 
-media_folder: uploads
+media_folder: cuppa-cms/uploads
 public_folder: /uploads
 site_url: https://cuppa.world
 display_url: https://cuppa.world
@@ -14,7 +14,7 @@ collections:
     files:
       - name: home
         label: Homepage
-        file: content/home.json
+        file: cuppa-cms/content/home.json
         format: json
         fields:
           - {label: Contact email, name: email, widget: string}

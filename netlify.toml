@@ -1,0 +1,4 @@
+[build]
+  base = "cuppa-cms"
+  command = "python3 build.py"
+  publish = "public"
