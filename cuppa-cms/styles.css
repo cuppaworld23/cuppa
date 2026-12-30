@@ -157,7 +157,7 @@ form input:not([type=checkbox]), form select { border:1px solid #ab9a86; border-
 
 /* Compact landing page */
 .essentials { background:var(--cream); padding-block:48px 54px; }
-.essentials-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:36px; }
+.essentials-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:36px; }
 .essentials-grid article { border-top:3px solid var(--caramel); padding-top:18px; scroll-margin-top:20px; }
 .essentials-grid h2 { font-size:clamp(27px,2.4vw,36px); color:var(--espresso); }
 .essentials-grid p { color:var(--muted); margin-top:10px; }
