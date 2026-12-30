@@ -108,18 +108,20 @@ ${about_list}
       <span class="eyebrow section-kicker"><span class="eyebrow-line"></span> Cuppa early access</span>
       <h2 id="dialog-title">Join the waiting list</h2>
       <p id="dialog-intro">Leave your details to register your interest.</p>
-      <form id="join-form">
+      <form id="join-form" name="waiting-list" method="POST" data-netlify="true" action="/">
+        <input type="hidden" name="form-name" value="waiting-list">
         <label for="interest-type">I’m interested in</label>
         <select id="interest-type" name="interest"><option value="member">Membership for myself</option><option value="gift">A gift membership</option></select>
         <label for="full-name">Your name</label>
         <input id="full-name" name="name" autocomplete="name" required maxlength="100">
         <label for="email">Email address</label>
         <input id="email" name="email" type="email" autocomplete="email" required maxlength="254">
-        <label class="consent"><input type="checkbox" name="consent" required><span>I agree to save these details on this device for this preview.</span></label>
-        <p class="form-note">This is a design preview. Details stay in this browser and are not sent to Cuppa.</p>
-        <button class="button button-dark" type="submit">Save my interest <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>I agree that Cuppa may store my details and contact me about the waiting list.</span></label>
+        <p class="form-note">Your details will be sent to Cuppa and processed by Netlify to manage the waiting list.</p>
+        <p class="form-note" id="form-error" role="alert" hidden>We couldn’t save your details. Please try again.</p>
+        <button class="button button-dark" type="submit">Join Waiting List <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
       </form>
-      <div id="success" hidden><p>Your interest has been saved on this device. Thank you for exploring Cuppa.</p><button class="button button-dark" id="done">Done</button></div>
+      <div id="success" hidden><p>Thank you for joining the Cuppa waiting list.</p><button class="button button-dark" id="done">Done</button></div>
     </div>
   </dialog>
 </body>
