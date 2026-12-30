@@ -42,7 +42,6 @@
       </a>
       <nav id="site-nav" aria-label="Main navigation">
         <a href="#how-it-works">How it works</a>
-        <a href="#interests">Shared Interests</a>
         <a href="#membership">Membership</a>
         <a href="#about">What is Cuppa</a>
       </nav>
@@ -81,17 +80,13 @@
             ${interest_tags}
           </div>
         </article>
-        <article id="membership">
-          <h2>Membership</h2>
-          <p>${membership_text}</p>
-        </article>
       </div>
     </section>
     <section class="section what-section" id="about" aria-labelledby="what-title">
       <div class="wrap">
         <h2 id="what-title">${about_title}</h2>
         <p class="what-intro">${about_intro}</p>
-        <ul>
+        <ul id="membership">
 ${about_list}
         </ul>
       </div>
