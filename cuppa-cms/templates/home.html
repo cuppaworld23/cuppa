@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#176C68">
-  <meta name="description" content="Cuppa is a friendly online friendship club for people aged 60 and over. Discover shared interests and enjoy regular conversations.">
+  <meta name="description" content="Cuppa is a friendly online friendship platform for people aged 50 and over. Discover shared interests and enjoy regular conversations.">
   <title>Cuppa — Good company, wherever you are</title>
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -41,9 +41,9 @@
         <svg class="brand-cup" aria-hidden="true"><use href="#cup"/></svg><span>Cuppa</span>
       </a>
       <nav id="site-nav" aria-label="Main navigation">
+        <a href="#about">What is Cuppa?</a>
         <a href="#how-it-works">How it works</a>
         <a href="#membership">Membership</a>
-        <a href="#about">What is Cuppa</a>
       </nav>
       <button class="button button-dark nav-join" data-join="member">Join Waiting List <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
       <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
@@ -67,6 +67,16 @@
       </div>
     </section>
 
+    <section class="section what-section" id="about" aria-labelledby="what-title">
+      <div class="wrap">
+        <h2 id="what-title">${about_title}</h2>
+        <p class="what-intro">${about_intro}</p>
+        <!-- Membership navigation opens the Cuppa overview below. -->
+        <ul id="membership">
+${about_list}
+        </ul>
+      </div>
+    </section>
     <section class="section essentials" aria-label="Cuppa at a glance">
       <div class="wrap essentials-grid">
         <article id="how-it-works">
@@ -80,16 +90,6 @@
             ${interest_tags}
           </div>
         </article>
-      </div>
-    </section>
-    <section class="section what-section" id="about" aria-labelledby="what-title">
-      <div class="wrap">
-        <h2 id="what-title">${about_title}</h2>
-        <p class="what-intro">${about_intro}</p>
-        <!-- Membership navigation opens the Cuppa overview below. -->
-        <ul id="membership">
-${about_list}
-        </ul>
       </div>
     </section>
   </main>
