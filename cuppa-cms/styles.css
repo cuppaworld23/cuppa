@@ -184,6 +184,14 @@ form input:not([type=checkbox]), form select { border:1px solid #ab9a86; border-
 .what-intro { color:var(--teal); font-size:clamp(21px,2.1vw,30px); line-height:1.35; font-weight:600; margin-top:12px; }
 .what-section ul { color:var(--espresso); margin:22px 0 0; padding-left:24px; }
 .what-section li { margin-bottom:7px; }
+@media (min-width:1101px) {
+  .header-inner { display:grid; grid-template-columns:253px 1fr auto; }
+  .header-inner .brand { justify-self:start; }
+  .header-inner nav { margin-left:0; gap:30px; }
+  .header-inner nav a[href="#about"] { min-width:129px; }
+  .header-inner nav a[href="#membership"] { margin-left:6px; }
+  .what-section { min-height:509px; }
+}
 @media (min-width:761px) and (max-width:1100px) {
   .header-inner { gap:14px; }
   .header-inner nav { gap:14px; }
